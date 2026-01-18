@@ -1,0 +1,71 @@
+---
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+import "../styles/global.css";
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="description"
+			content="Quinta India Analytics - Sistema Inteligente de Negocio"
+		/>
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body
+		class="bg-[#f1f5f9] text-slate-950 font-sans selection:bg-indigo-100 selection:text-indigo-900 min-h-screen relative"
+	>
+		<!-- Fixed Navigation Button -->
+		<a
+			href="https://nubelaweb.netlify.app/"
+			class="fixed top-6 left-6 z-[100] bg-white/80 backdrop-blur-md px-5 py-2.5 rounded-2xl shadow-xl border border-slate-200 text-slate-900 font-black text-[10px] uppercase tracking-widest hover:scale-105 hover:bg-white transition-all flex items-center gap-2 group"
+		>
+			<span
+				class="group-hover:-translate-x-1 transition-transform inline-block"
+				>←</span
+			> Catálogo Pro
+		</a>
+
+		<slot />
+
+		<!-- Footer Branding -->
+		<footer
+			class="max-w-7xl mx-auto px-4 py-12 text-center border-t border-slate-200"
+		>
+			<div class="flex flex-col items-center gap-4">
+				<div
+					class="w-12 h-0.5 bg-gradient-to-r from-transparent via-slate-300 to-transparent"
+				>
+				</div>
+				<p
+					class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]"
+				>
+					Quinta India <span class="text-indigo-600/50"
+						>Analytics</span
+					>
+				</p>
+				<p class="text-[9px] font-bold text-slate-400">
+					© 2026 • Desarrollado con Inteligencia por <a
+						href="https://wa.me/541162053677"
+						class="hover:text-indigo-600 transition-colors"
+						>Quinta India</a
+					>
+				</p>
+			</div>
+		</footer>
+	</body>
+</html>

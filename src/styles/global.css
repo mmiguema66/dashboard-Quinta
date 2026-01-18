@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+    @media print {
+        @page {
+            size: A4 portrait;
+            margin: 8mm;
+        }
+
+        [data-html2canvas-ignore],
+        button,
+        select,
+        .no-print {
+            display: none !important;
+        }
+
+        #dashboard-content {
+            width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: white !important;
+            transform: scale(0.8);
+            transform-origin: top center;
+        }
+
+        .bg-white\/90 {
+            background: white !important;
+            backdrop-filter: none !important;
+            border: 1px solid #e2e8f0 !important;
+        }
+
+        .shadow-sm,
+        .shadow-md,
+        .shadow-lg,
+        .shadow-xl,
+        .shadow-2xl {
+            box-shadow: none !important;
+            border: 1px solid #e2e8f0 !important;
+        }
+
+        body {
+            background: white !important;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        svg {
+            max-width: 24px;
+            max-height: 24px;
+            display: inline-block !important;
+        }
+    }
+}

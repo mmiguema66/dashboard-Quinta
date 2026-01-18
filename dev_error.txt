@@ -1,0 +1,89 @@
+﻿
+> dash-india@0.0.0 dev
+> astro dev
+
+node.exe : [31m[1m15
+:44:08[22m [ERROR] [@
+astrojs/tailwind][39m
+ An unhandled error 
+occurred while 
+running the [1m"astro
+:config:setup"[22m 
+hook
+En línea: 1 Carácter: 
+1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([31m[1m1   
+ 5:44:...etup"[22    
+m hook:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+It looks like you're 
+trying to use 
+`tailwindcss` 
+directly as a PostCSS 
+plugin. The PostCSS 
+plugin has moved to a 
+separate package, so 
+to continue using 
+Tailwind CSS with 
+PostCSS you'll need 
+to install `@tailwindc
+ss/postcss` and 
+update your PostCSS 
+configuration.
+  [1mLocation:[22m
+    [4mC:\Users\pc\De
+sktop\proyectos 
+web-ia\dash 1\node_mod
+ules\tailwindcss\dist\
+chunk-CT46QCH7.mjs:38:
+1643[24m
+  [1mStack 
+trace:[22m
+[2m    at Ha (file://
+/C:/Users/pc/Desktop/p
+royectos%20web-ia/dash
+%201/node_modules/tail
+windcss/dist/chunk-CT4
+6QCH7.mjs:38:1643)
+    at async 
+astro:config:setup (fi
+le:///C:/Users/pc/Desk
+top/proyectos%20web-ia
+/dash%201/node_modules
+/@astrojs/tailwind/dis
+t/index.js:45:17)
+    at async 
+runHookInternal (file:
+///C:/Users/pc/Desktop
+/proyectos%20web-ia/da
+sh%201/node_modules/as
+tro/dist/integrations/
+hooks.js:51:5)
+    at async 
+createContainer (file:
+///C:/Users/pc/Desktop
+/proyectos%20web-ia/da
+sh%201/node_modules/as
+tro/dist/core/dev/cont
+ainer.js:23:14)
+    at async dev (file
+:///C:/Users/pc/Deskto
+p/proyectos%20web-ia/d
+ash%201/node_modules/a
+stro/dist/core/dev/dev
+.js:23:19)[22m
